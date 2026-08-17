@@ -1,3 +1,5 @@
+
+
 # Golang Project Starter
 
 This project contains the most common used features used in a golang project, which includes
@@ -52,7 +54,7 @@ Install all the dependencies using the [goproxy.io](https://goproxy.io) GOPROXY.
 
 ### `make run mod=module`
 
-Run the specific module which is located in the cmd package.
+Run the specific module which is located in the cmd package. For example, `make run mod=server`.
 
 ### `make webdev`
 
